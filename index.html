@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="StudyShelf — affordable CBSE Class 10 and 11 notes, revision sheets and practice resources in English and Hindi.">
+  <title>StudyShelf — Learn Better. Spend Less.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">CBSE Class 10 &amp; 11 resources <span>·</span> English &amp; Hindi</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="StudyShelf home">
+      <span class="brand-mark" aria-hidden="true">S<span>✦</span></span>
+      <span>Study<span class="gold">Shelf</span><small>LEARN BETTER. SPEND LESS.</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#catalogue">Shop</a><a href="#how">How it works</a><a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="Open enquiry cart">Enquiry list <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> YOUR DIGITAL STUDY LIBRARY</div>
+        <h1>Study smarter.<br><em>Reach further.</em></h1>
+        <p>Thoughtfully organised study resources for CBSE Class 10 and 11. Find revision material that helps you make every study session count.</p>
+        <div class="hero-actions"><a class="button primary" href="#catalogue">Explore resources <span>↗</span></a><a class="text-link" href="#how">How ordering works</a></div>
+        <div class="hero-note"><span>✦</span> Student-friendly prices · English &amp; Hindi</div>
+      </div>
+      <div class="hero-art" aria-label="StudyShelf study library illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book-stack"><div class="book book-back"></div><div class="book book-mid"></div><div class="book book-front"><span>STUDY</span><b>SHELF</b><small>YOUR NEXT CHAPTER</small></div></div>
+        <div class="floating-card card-top">✦ <span>Learn with clarity</span></div>
+        <div class="floating-card card-bottom"><b>10 + 11</b><span>CBSE resources</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>10 &amp; 11</b><span>CBSE classes</span></div><div><b>EN + HI</b><span>Two languages</span></div><div><b>PDF</b><span>Digital resources</span></div><div><b>DM</b><span>Personal ordering</span></div>
+    </section>
+
+    <section class="section catalogue-section" id="catalogue">
+      <div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Find your next <em>study edge.</em></h2><p>Browse the catalogue and add resources to your enquiry list.</p></div><span class="collection-count" id="resultCount">6 RESOURCES</span></div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search notes, subjects, topics..." aria-label="Search resources"></label>
+        <div class="filter-buttons" role="group" aria-label="Filter by class">
+          <button class="filter active" data-class="All">All</button><button class="filter" data-class="10">Class 10</button><button class="filter" data-class="11">Class 11</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No resources match your search. Try another keyword or class.</div>
+      <p class="catalogue-disclaimer">Product titles and prices shown are sample listings. Replace them with your actual, available materials before publishing.</p>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div class="feature-icon">✦</div><div><div class="eyebrow">A LITTLE MORE FOCUS. A LOT MORE CLARITY.</div><h2>Made for students,<br><em>not complicated.</em></h2></div>
+      <p>StudyShelf brings useful, clearly organised learning resources together in one place. Preview the details, ask questions, and order directly through Instagram.</p>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="section-heading"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>How ordering <em>works.</em></h2></div></div>
+      <div class="steps">
+        <article><span>01</span><h3>Explore</h3><p>Browse resources by class, subject and type.</p></article>
+        <article><span>02</span><h3>Enquire</h3><p>Add items to your list and send an order enquiry.</p></article>
+        <article><span>03</span><h3>Confirm</h3><p>Check availability, language, price and delivery details with us.</p></article>
+        <article><span>04</span><h3>Receive</h3><p>Get your digital resource after the order is confirmed.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-section"><div class="eyebrow">NEED A HAND?</div><h2>Not sure what you need?</h2><p>Tell us your class, subject and chapter. We’ll help you find a suitable resource.</p><a class="button primary" id="helpLink" href="#">Ask on Instagram ↗</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S<span>✦</span></span><span>Study<span class="gold">Shelf</span><small>LEARN BETTER. SPEND LESS.</small></span></a><div class="footer-links"><a href="#catalogue">Catalogue</a><a href="#how">Ordering</a><a id="telegramLink" href="#" target="_blank" rel="noopener">Telegram</a><a id="instagramLink" href="#" target="_blank" rel="noopener">Instagram</a></div><p>© <span id="year"></span> StudyShelf. Educational resources for learning.</p><small class="legal">StudyShelf is an independent resource store and is not affiliated with or endorsed by CBSE. Only original or properly licensed materials are offered.</small></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Enquiry list" aria-hidden="true">
+    <div class="drawer-head"><div><div class="eyebrow">YOUR SELECTION</div><h2>Enquiry list</h2></div><button class="icon-button" id="cartClose" aria-label="Close">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="cart-empty">Your list is empty. Add a resource to get started.</p></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Indicative total</span><b id="cartTotal">₹0</b></div><p>Final availability and price will be confirmed in chat. No payment is collected on this website.</p><button class="button primary full" id="sendEnquiry">Send enquiry on Instagram ↗</button><button class="clear-button" id="clearCart">Clear list</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
