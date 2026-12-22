@@ -2,7 +2,7 @@
 // Replace the sample products and prices with resources you actually offer.
 const CONFIG = {
   instagramUrl: "https://www.instagram.com/studyyshelf.in/",
-  telegramUrl: "https://t.me/studyyshelf_in"
+  telegramUrl: "https://t.me/studyyshelf_bot"
 };
 
 const products = [
