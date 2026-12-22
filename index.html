@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="StudyShelf — affordable CBSE Class 10 and 11 notes, revision sheets and question banks in English and Hindi.">
+  <title>StudyShelf | Learn Better. Spend Less.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="StudyShelf home">
+      <span class="brand-mark">S</span>
+      <span>Study<span class="gold">Shelf</span><small>LEARN BETTER. SPEND LESS.</small></span>
+    </a>
+    <nav>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR SMARTER STUDY SPACE</p>
+        <h1>Study smarter.<br><span class="gold">Go further.</span></h1>
+        <p class="hero-text">Clear, student-friendly study materials for CBSE Class 10 and 11 — made to help you revise with confidence, without spending too much.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#resources">Explore resources <span>↗</span></a>
+          <a class="button secondary" href="#about">Why StudyShelf?</a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> English & Hindi resources</div>
+      </div>
+      <div class="hero-art" aria-label="StudyShelf study resources illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="book-stack">
+          <div class="book book-back"><span>STUDY</span><b>01</b></div>
+          <div class="book book-mid"><span>REVISE</span><b>02</b></div>
+          <div class="book book-front"><span>MASTER</span><b>03</b></div>
+        </div>
+        <div class="floating-card card-top">✦ <span>Learn at your pace</span></div>
+        <div class="floating-card card-bottom"><strong>10 / 11</strong><span>CBSE Classes</span></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>10 & 11</strong><span>CBSE classes</span></div>
+      <div><strong>EN + HI</strong><span>Two languages</span></div>
+      <div><strong>Student-first</strong><span>Simple and focused</span></div>
+    </section>
+
+    <section class="section" id="resources">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE RESOURCE SHELF</p><h2>Find what you need.</h2></div>
+        <p>Choose a class, explore the available materials, and send an enquiry to order.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by class">
+          <button class="filter active" data-filter="all">All resources</button>
+          <button class="filter" data-filter="10">Class 10</button>
+          <button class="filter" data-filter="11">Class 11</button>
+        </div>
+        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search resources..." aria-label="Search resources"></label>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>No matching resources yet. Try another search.</p>
+      <p class="small-note">Prices and sample listings are editable in <code>script.js</code>. Only list materials you have created or have permission to distribute.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-symbol">S<span>.</span></div>
+      <div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Made for the everyday learner.</h2>
+        <p>StudyShelf brings useful, easy-to-follow study resources together in one place. Our goal is simple: make focused learning more accessible with affordable materials and a clean, distraction-free experience.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Your next study step<br><span class="gold">starts here.</span></h2>
+      <p>Have a question or want to order a resource? Reach out through our social channels.</p>
+      <div class="contact-actions">
+        <a id="instagram-link" class="button primary" href="https://www.instagram.com/studyyshelf.in/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a id="telegram-link" class="button secondary" href="https://t.me/studyyshelf_in" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+      </div>
+      <p class="handle-line">Instagram: @studyyshelf.in <span>•</span> Telegram: @studyyshelf_in</p>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">Study<span class="gold">Shelf</span></a><span>© <span id="year"></span> StudyShelf. Learn Better. Spend Less.</span><a href="#top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
